@@ -56,7 +56,7 @@ const fallbackAnalysis = (text) => {
  */
 const analyzeComplaint = async (complaintText) => {
   try {
-    const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+    const model = genAI.getGenerativeModel({ model: 'gemini-3.5-flash' });
 
     const prompt = `Analyze the following sustainability complaint from a college campus and return ONLY valid JSON with no markdown, no code blocks, no extra text.
 
