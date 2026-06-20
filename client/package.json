@@ -20,7 +20,8 @@
     "react-intersection-observer": "^10.0.3",
     "react-router-dom": "^6.24.0",
     "react-toastify": "^10.0.5",
-    "recharts": "^2.12.7"
+    "recharts": "^2.12.7",
+    "three": "^0.184.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.3",
